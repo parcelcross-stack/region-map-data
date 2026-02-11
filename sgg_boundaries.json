@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sido": "서울특별시",
+        "sgg": "종로구"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [126.9671, 37.5920],
+            [126.9830, 37.6010],
+            [126.9980, 37.5850]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sido": "서울특별시",
+        "sgg": "강남구"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [127.0200, 37.5050],
+            [127.0400, 37.5150],
+            [127.0600, 37.4950]
+          ]
+        ]
+      }
+    }
+  ]
+}
